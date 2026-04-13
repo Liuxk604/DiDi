@@ -1,0 +1,29 @@
+# Ralphy Configuration
+# https://github.com/michaelshimeles/ralphy
+
+project:
+  name: "robotaxi-feedback-platform"
+  language: "TypeScript"
+  framework: "Next.js"
+  description: "Robotaxi passenger feedback management platform with dashboard, AI analysis, mock data, deployment, and delivery docs."
+
+commands:
+  test: "npm run test --if-present"
+  lint: "npm run lint --if-present"
+  build: "npm run build --if-present"
+
+rules:
+  - "This repository starts nearly empty. Build the project from scratch inside this repository."
+  - "Follow PRD.md strictly and complete all required deliverables, including code, README, mock data, deployment guidance, process artifacts, and retrospective documentation."
+  - "Use Next.js + TypeScript + Tailwind CSS + Prisma + SQLite unless a small deviation is clearly justified."
+  - "The frontend must follow the quantified design requirements in PRD.md and should look clean, modern, flat, and consistent."
+  - "Generate realistic mock Robotaxi feedback data and document the data design and distribution logic."
+  - "Always create or update README.md, .env.example, seed scripts, and any required setup docs as the project evolves."
+  - "Maintain clear git history with meaningful incremental commits throughout development."
+  - "Before final completion, verify local run/build paths and ensure the app is in a deployable state."
+  - "If an API key is missing at runtime, provide graceful fallback or clear error messaging instead of breaking the UI."
+  - "Do not stop at partial scaffolding; continue until the platform is functionally complete against PRD.md."
+
+boundaries:
+  never_touch:
+    - "PRD.docx"
